@@ -1,0 +1,25 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace assement_04
+{
+    internal class book
+    {
+        public string Title { get; set; }
+        public string ISBN { get; set; }
+        public DateTime PublicationDate { get; set; }
+        public book(string title, string iSBN, DateTime publicationDate)
+        {
+            Title = title;
+            ISBN = iSBN;
+            PublicationDate = publicationDate;
+        }
+        public override string ToString()
+        {
+            return $"{Title} - {ISBN} - {PublicationDate.ToShortDateString()}";
+        }
+    }
+}
